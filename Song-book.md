@@ -25,3 +25,7 @@ erDiagram
         GUID SongId "it doesn't have a relation with the song table, log is the only purpose"
     }
 ```
+
+## Components Mockup
+
+![](https://drive.google.com/file/d/1sB-lX2X_Kzz9A-qmStwVJnHO_MiMbuLX/view?usp=sharing)
