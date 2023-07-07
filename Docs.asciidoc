@@ -1,0 +1,7 @@
+Welcome to the songbook wiki!
+
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
