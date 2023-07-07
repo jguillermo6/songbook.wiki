@@ -1,8 +1,1 @@
-Welcome to the songbook wiki!
-
-```mermaid
-graph LR
-   A --> B
-   A -->C
-   C -->D
-``` 
+ 
