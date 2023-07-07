@@ -28,4 +28,4 @@ erDiagram
 
 ## Components Mockup
 
-![](https://drive.google.com/file/d/1sB-lX2X_Kzz9A-qmStwVJnHO_MiMbuLX/view?usp=sharing)
+![](https://lh3.googleusercontent.com/u/0/drive-viewer/AITFw-xSQIzOLb_KP9zZyk9qjr88gFNw1yNWWI9UHo3WOmGGIQm0GYoCkBUBywaMtZJrFWKFs4xD2U82SEMYnBdGgqoroSy2Nw=w1920-h657)
