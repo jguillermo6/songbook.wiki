@@ -1,0 +1,2 @@
+Summary
+The purpose of this project is to create a PWA which allows the users to save their songs with their chords, move the harmony of any song on intervals of 1/2, and share those songs with other users
