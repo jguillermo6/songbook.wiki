@@ -29,3 +29,24 @@ erDiagram
 ## Components Mockup
 
 ![](https://lh3.googleusercontent.com/u/0/drive-viewer/AITFw-xSQIzOLb_KP9zZyk9qjr88gFNw1yNWWI9UHo3WOmGGIQm0GYoCkBUBywaMtZJrFWKFs4xD2U82SEMYnBdGgqoroSy2Nw=w1920-h657)
+
+
+## Class Diagram
+
+```mermaid
+classDiagram
+    class MusicalNotesFactory{
+        -string[] _Keys
+        +MusicalNote[] Notes
+        +MusicalNotesFactory() : MusicalNote[]
+    }    
+    class MusicalNote{
+        +string Key
+        -MusicalNote Next
+        -MusicalNote Prev
+    }
+    class NoteSsongSwitcher{
+        +Up()
+        +Down()
+    }
+```
